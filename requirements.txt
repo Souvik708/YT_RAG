@@ -1,0 +1,17 @@
+# Minimal pinned deps for YT_app.py (match dev env)
+streamlit==1.48.1
+python-dotenv==1.1.1
+youtube-transcript-api==1.2.2
+
+# LangChain core + integrations used
+langchain==0.3.27
+langchain-core==0.3.75
+langchain-community==0.3.29
+langchain-google-genai==2.0.10
+
+# Embeddings + vector store
+faiss-cpu==1.12.0
+
+# Google Generative AI stack (kept in sync with langchain-google-genai 2.0.10)
+google-generativeai==0.8.5
+google-ai-generativelanguage==0.6.15
